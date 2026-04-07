@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+    font-family: 'Figtree', sans-serif;
+}
+
+body, html {
+    scrollbar-width: none;
+}
+
+@layer components {
+    .hover-shadow {
+      @apply shadow-[4px_4px_0px_0px_rgba(0,0,0,0.30)] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none transition-all
+    }
+
+    .hover-color {
+        @apply hover:bg-indigo-800 transition-all
+    }
+
+    .social-media-btn {
+        @apply p-2 w-10 h-10 rounded-full bg-slate-800 text-white flex items-center justify-center text-xl hover-shadow hover-color;
+    }
+}
+
+
